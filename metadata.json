@@ -1,0 +1,6 @@
+{
+  "name": "Pehnava Clothing",
+  "description": "Accounting & stock management app for Pehnava Clothing Store. Track inventory, sales, purchases, discounts, stock levels, debtors, creditors, customer profiles, expenses and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
